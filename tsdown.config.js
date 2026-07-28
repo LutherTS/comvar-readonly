@@ -7,6 +7,5 @@ export default defineConfig({
   minify: true,
   deps: {
     neverBundle: ["vscode"],
-    alwaysBundle: ["@lutherts/error-handling", "@comvar/core-readonly"],
   },
 });
