@@ -5,4 +5,8 @@ export default defineConfig({
   outDir: "tsdown/library",
   dts: false,
   minify: true,
+  deps: {
+    neverBundle: ["vscode"],
+    alwaysBundle: ["@lutherts/error-handling", "@comvar/core-readonly"],
+  },
 });
