@@ -1,10 +1,10 @@
 /* data */
 
-export const frData = Object.freeze({
-  composedVariablesExclusives: Object.freeze({
-    variables: Object.freeze({}),
-    arguments: Object.freeze({}),
-  }),
+export const frData = /** @type {const} */ ({
+  composedVariablesExclusives: {
+    variables: {},
+    arguments: {},
+  },
 });
 
 /* manual composedVariablesExclusives */

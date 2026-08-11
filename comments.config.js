@@ -52,6 +52,14 @@ const libraries = {
     coreReadonlyCommentVariablesData.libraryVariations.EN,
 }; // can be omitted
 
+/* sharedVariables */
+
+const sharedVariables = undefined; // can be omitted
+
+/* templateFunctions */
+
+const templateFunctions = undefined; // can be omitted
+
 /* config */
 
 const config = {
@@ -62,6 +70,8 @@ const config = {
   composedVariablesExclusives,
   variations,
   libraries,
+  sharedVariables,
+  templateFunctions,
 };
 
 export default config;
