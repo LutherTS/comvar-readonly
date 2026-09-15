@@ -33,10 +33,10 @@ const escapeRegex = (/** @type {string} */ string) =>
 
 const $COMMENT = "$COMMENT"; // from "@comvar/core-readonly"
 
-const subkeySeparator = "#"; // from "@comvar/core-readonly"
+const SUBKEY_SEPARATOR = "#"; // from "@comvar/core-readonly"
 
 const flattenedConfigDataPlaceholderGlobalRegex = new RegExp(
-  `${escapeRegex($COMMENT)}${escapeRegex(subkeySeparator)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(subkeySeparator)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
+  `${escapeRegex($COMMENT)}${escapeRegex(SUBKEY_SEPARATOR)}([\\p{Lu}\\p{Lo}\\p{N}_]+(?:${escapeRegex(SUBKEY_SEPARATOR)}[\\p{Lu}\\p{Lo}\\p{N}_]+)*)`,
   "gu",
 ); // from "@comvar/core-readonly"
 

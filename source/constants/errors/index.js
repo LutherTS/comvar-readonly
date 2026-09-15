@@ -1,32 +1,32 @@
 import { typeError } from "@lutherts/error-handling";
 
 import {
-  noProjectRoot,
-  noTsExtensionApi,
-  comvarReadonlyCouldntStart,
-} from "./messages.js";
-import {
-  NO_WORKSPACE_FOLDERS,
-  NO_TS_EXTENSION_API,
-  COMVAR_READONLY_NOT_INITIALIZED,
-} from "./statuses.js";
+  // error messages
+  NO_PROJECT_ROOT_MESSAGE,
+  NO_TS_EXTENSION_API_MESSAGE,
+  COMVAR_READONLY_COULDNT_START_MESSAGE,
+  // error statuses
+  NO_PROJECT_ROOT_STATUS,
+  NO_TS_EXTENSION_API_STATUS,
+  COMVAR_READONLY_COULDNT_START_STATUS,
+} from "../../comment-variables/items.js";
 
 /* extension error objects */
 
 export const noProjectRootError = /** @type {const} */ ({
-  message: noProjectRoot,
-  status: NO_WORKSPACE_FOLDERS,
+  message: NO_PROJECT_ROOT_MESSAGE,
+  status: NO_PROJECT_ROOT_STATUS,
   ...typeError,
 });
 
 export const noTsExtensionApiError = /** @type {const} */ ({
-  message: noTsExtensionApi,
-  status: NO_TS_EXTENSION_API,
+  message: NO_TS_EXTENSION_API_MESSAGE,
+  status: NO_TS_EXTENSION_API_STATUS,
   ...typeError,
 });
 
 export const comvarReadonlyCouldntStartError = /** @type {const} */ ({
-  message: comvarReadonlyCouldntStart,
-  status: COMVAR_READONLY_NOT_INITIALIZED,
+  message: COMVAR_READONLY_COULDNT_START_MESSAGE,
+  status: COMVAR_READONLY_COULDNT_START_STATUS,
   ...typeError,
 });

@@ -4,17 +4,20 @@ import path from "path";
 
 import { showVSCodeError } from "@lutherts/error-handling";
 import {
-  defaultConfigFileName,
-  packageJsonFileName,
+  DEFAULT_CONFIG_FILE_NAME,
+  PACKAGE_JSON_FILE_NAME,
 } from "@comvar/core-readonly";
+
+import {
+  // strings
+  SUCCESSFULLY_INITIALIZED,
+} from "../comment-variables/items.js";
 
 import {
   noProjectRootError,
   noTsExtensionApiError,
   comvarReadonlyCouldntStartError,
 } from "../constants/errors/index.js";
-
-import { successfullyInitialized } from "./constants/index.js";
 
 import { getTsExtensionApi } from "./utilities/get-ts-extension-api.js";
 import { configureTsServerPlugin } from "./utilities/configure-ts-server-plugin.js";
@@ -35,7 +38,7 @@ export async function activate(/** @type {vscode.ExtensionContext} */ context) {
 
   // Only acknowledges the expected default config file path.
   const rootDirectoryPath = rootDirectory.uri.fsPath;
-  const configFilePath = path.join(rootDirectoryPath, defaultConfigFileName);
+  const configFilePath = path.join(rootDirectoryPath, DEFAULT_CONFIG_FILE_NAME);
 
   // Gets and ensures the presence of the TS Extension API.
   const tsExtensionApi = await getTsExtensionApi();
@@ -65,7 +68,7 @@ export async function activate(/** @type {vscode.ExtensionContext} */ context) {
   );
 
   // Creates the sub-watchers for both the default config file path and the package.json file path, meant to react to their changes by firing `refreshConfigBound`.
-  const watchGlob = `{${defaultConfigFileName},${packageJsonFileName}}`;
+  const watchGlob = `{${DEFAULT_CONFIG_FILE_NAME},${PACKAGE_JSON_FILE_NAME}}`;
   const relativePattern = new vscode.RelativePattern(rootDirectory, watchGlob);
   const watcher = vscode.workspace.createFileSystemWatcher(relativePattern);
 
@@ -88,7 +91,7 @@ export async function activate(/** @type {vscode.ExtensionContext} */ context) {
     showVSCodeError(vscode, comvarReadonlyCouldntStartError);
     return;
   } else {
-    vscode.window.showInformationMessage(successfullyInitialized);
+    vscode.window.showInformationMessage(SUCCESSFULLY_INITIALIZED);
   }
 
   // Refreshes the config every time the VS Code configuration changes. (Notably when changing the TypeScript version used for JavaScript and TypeScript language features.)

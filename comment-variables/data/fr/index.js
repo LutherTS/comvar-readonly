@@ -2,8 +2,10 @@
 
 export const frData = /** @type {const} */ ({
   composedVariablesExclusives: {
-    variables: {},
-    arguments: {},
+    words: {},
+    phrases: {},
+
+    runtimeVariables: {},
   },
 });
 

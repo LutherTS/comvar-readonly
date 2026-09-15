@@ -1,4 +1,7 @@
-import { TYPESCRIPT_SERVER_PLUGIN } from "../constants/index.js";
+import {
+  // TypeScript server plugins names
+  TYPESCRIPT_SERVER_PLUGIN_NAME,
+} from "../../comment-variables/items.js";
 
 /**
  * @typedef {import("../../typedefs/index.js").TsExtensionApi} TsExtensionApi
@@ -11,5 +14,5 @@ export const configureTsServerPlugin = (
   /** @type {TsExtensionApi} */ tsExtensionApi,
   /** @type {PluginConfig} */ pluginConfig,
 ) => {
-  tsExtensionApi.configurePlugin(TYPESCRIPT_SERVER_PLUGIN, pluginConfig);
+  tsExtensionApi.configurePlugin(TYPESCRIPT_SERVER_PLUGIN_NAME, pluginConfig);
 };
