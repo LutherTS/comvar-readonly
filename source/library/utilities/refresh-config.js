@@ -3,8 +3,7 @@ import * as vscode from "vscode";
 import {
   successFalse,
   successTrue,
-  showVSCodeError,
-  // treatVSCodeErrors
+  treatVSCodeErrors,
 } from "@lutherts/error-handling";
 import { resolveConfigReadonly } from "@comvar/core-readonly";
 
@@ -30,12 +29,7 @@ export const refreshConfig = async (
 
   if (!resolveConfigReadonlyResults.success) {
     const { errors } = resolveConfigReadonlyResults;
-    // treatVSCodeErrors(errors)
-    const threeErrorsMax = errors.slice(0, 3);
-
-    for (const error of threeErrorsMax) {
-      showVSCodeError(vscode, error);
-    }
+    treatVSCodeErrors(vscode, errors);
     return successFalse;
   }
 
