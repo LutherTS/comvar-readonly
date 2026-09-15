@@ -29,11 +29,11 @@ const composedVariablesExclusives = /** @type {const} */ ([
 import { EN, ENGLISH, FR, FRANÇAIS } from "./comment-variables/index.js";
 import { enData } from "./comment-variables/data/en/index.js";
 
-const variations = Object.freeze({
-  variants: Object.freeze({
-    [EN]: Object.freeze({ label: ENGLISH }),
-    [FR]: Object.freeze({ label: FRANÇAIS }),
-  }),
+const variations = /** @type {const} */ ({
+  variants: {
+    [EN]: { label: ENGLISH },
+    [FR]: { label: FRANÇAIS },
+  },
   variant: EN,
   referenceData: enData,
   referenceVariant: EN,

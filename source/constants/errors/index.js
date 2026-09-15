@@ -13,19 +13,19 @@ import {
 
 /* extension error objects */
 
-export const noProjectRootError = Object.freeze({
+export const noProjectRootError = /** @type {const} */ ({
   message: noProjectRoot,
   status: NO_WORKSPACE_FOLDERS,
   ...typeError,
 });
 
-export const noTsExtensionApiError = Object.freeze({
+export const noTsExtensionApiError = /** @type {const} */ ({
   message: noTsExtensionApi,
   status: NO_TS_EXTENSION_API,
   ...typeError,
 });
 
-export const comvarReadonlyCouldntStartError = Object.freeze({
+export const comvarReadonlyCouldntStartError = /** @type {const} */ ({
   message: comvarReadonlyCouldntStart,
   status: COMVAR_READONLY_NOT_INITIALIZED,
   ...typeError,
