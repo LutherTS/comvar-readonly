@@ -15,6 +15,7 @@ export const enData = /** @type {const} */ ({
       },
     },
   },
+
   composedVariablesExclusives: {
     words: {},
     phrases: {
@@ -43,7 +44,8 @@ export const enData = /** @type {const} */ ({
       },
       typescriptServerPlugins: {
         names: {
-          typescriptServerPlugin: "typescript-server-plugin" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TYPESCRIPTSERVERPLUGINS#NAMES#TYPESCRIPTSERVERPLUGIN / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TYPESCRIPTSERVERPLUGINS#NAMES#TYPESCRIPTSERVERPLUGIN */,
+          typescriptServerPlugin:
+            "typescript-server-plugin" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TYPESCRIPTSERVERPLUGINS#NAMES#TYPESCRIPTSERVERPLUGIN / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TYPESCRIPTSERVERPLUGINS#NAMES#TYPESCRIPTSERVERPLUGIN */,
         },
       },
       strings: {
