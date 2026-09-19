@@ -10,6 +10,7 @@ export default defineConfig({
       files: ["source/typedefs/index.js"],
       rules: {
         "eslint/no-unused-vars": "off",
+        "unicorn/no-useless-empty-export": "off",
       },
     },
   ],
