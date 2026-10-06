@@ -35,13 +35,6 @@
     "@lutherts/error-handling": "^0.2.19",
     "typescript-server-plugin": "file:plugin/package/typescript-server-plugin-0.1.9.tgz"
   },
-  "devDependencies": {
-    "@types/vscode": "1.110",
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0",
-    "tsdown": "^0.23.0",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
-  },
   "contributes": {
     "typescriptServerPlugins": [
       {
@@ -59,5 +52,12 @@
   "icon": "images/comvar-logo-light-256.png",
   "engines": {
     "vscode": "^1.110.0"
+  },
+  "devDependencies": {
+    "@types/vscode": "1.110",
+    "oxfmt": "^0.72.0",
+    "oxlint": "^1.87.0",
+    "tsdown": "^0.23.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }
