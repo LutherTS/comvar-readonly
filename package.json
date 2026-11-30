@@ -23,7 +23,7 @@
     "build": "tsdown",
     "lint": "oxlint",
     "build:plugin": "tsdown --config ./plugin/tsdown.config.js",
-    "install-plugin": "npm i file:plugin/package/typescript-server-plugin-0.1.9.tgz",
+    "install-plugin": "npm i file:plugin/package/comvar-readonly-typescript-server-plugin-0.1.10.tgz",
     "install-plugin:dev": "npm i file:plugin",
     "rem-dev": "npm uninstall @types/vscode tsdown typescript oxfmt oxlint",
     "add-dev": "npm install @types/vscode@1.110 tsdown typescript@npm:@typescript/typescript6 oxfmt oxlint --save-dev",
@@ -31,14 +31,24 @@
     "latest": "npm i @lutherts/error-handling@latest @comvar/core-readonly@latest"
   },
   "dependencies": {
-    "@comvar/core-readonly": "^0.2.5",
-    "@lutherts/error-handling": "^0.2.19",
-    "typescript-server-plugin": "file:plugin/package/typescript-server-plugin-0.1.9.tgz"
+    "@comvar/core-readonly": "^0.2.6",
+    "@lutherts/error-handling": "^0.2.21",
+    "comvar-readonly-typescript-server-plugin": "file:plugin/package/comvar-readonly-typescript-server-plugin-0.1.10.tgz"
+  },
+  "devDependencies": {
+    "@types/vscode": "1.110",
+    "oxfmt": "^0.72.0",
+    "oxlint": "^1.87.0",
+    "tsdown": "^0.23.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.1"
   },
   "contributes": {
     "typescriptServerPlugins": [
       {
-        "name": "typescript-server-plugin",
+        "name": "comvar-readonly-typescript-server-plugin",
         "enableForWorkspaceTypeScriptVersions": true
       }
     ]
@@ -52,12 +62,5 @@
   "icon": "images/comvar-logo-light-256.png",
   "engines": {
     "vscode": "^1.110.0"
-  },
-  "devDependencies": {
-    "@types/vscode": "1.110",
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.87.0",
-    "tsdown": "^0.23.0",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }

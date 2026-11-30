@@ -1,6 +1,6 @@
 {
-  "name": "typescript-server-plugin",
-  "version": "0.1.9",
+  "name": "comvar-readonly-typescript-server-plugin",
+  "version": "0.1.10",
   "files": [
     "tsdown/index.cjs"
   ],
