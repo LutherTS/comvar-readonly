@@ -40,21 +40,27 @@ const variations = /** @type {const} */ ({
   allowIncompleteVariations: true,
 });
 
-/* libraries */
+/* libraryVariables */
 
 import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
 import { commentVariablesData as coreReadonlyCommentVariablesData } from "@comvar/core-readonly";
 
-const libraries = {
+const libraryVariables = {
   [errorHandlingCommentVariablesData.libraryKey]:
-    errorHandlingCommentVariablesData.libraryVariations.EN,
+    errorHandlingCommentVariablesData.libraryVariations,
   [coreReadonlyCommentVariablesData.libraryKey]:
-    coreReadonlyCommentVariablesData.libraryVariations.EN,
+    coreReadonlyCommentVariablesData.libraryVariations,
 }; // can be omitted
 
-/* sharedVariables */
+/* otherVariations */
 
-const sharedVariables = undefined; // can be omitted
+const otherVariations = {
+  variants: {
+    [EN]: ["en"],
+    [FR]: ["fr"],
+  },
+  variant: EN,
+};
 
 /* templateFunctions */
 
@@ -73,8 +79,8 @@ const config = {
   lintConfigImports,
   composedVariablesExclusives,
   variations,
-  libraries,
-  sharedVariables,
+  libraryVariables,
+  otherVariations,
   templateFunctions,
   runtimeVariables,
 };
