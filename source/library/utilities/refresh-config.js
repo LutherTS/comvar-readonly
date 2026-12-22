@@ -35,7 +35,6 @@ export const refreshConfig = async (
 
   // Updates the TypeScript server plugin via the TS extension API, with the fresh `libraries` (now from `libraryVariables`) data.
   const {
-    // libraries: librariesData,
     libraryVariationKeys_libraryVariationValues,
     // userlandJsonImports__Absolute,
     userlandJsonImports__Relative,
