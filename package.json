@@ -31,8 +31,8 @@
     "latest": "npm i @lutherts/error-handling@latest @comvar/core-readonly@latest"
   },
   "dependencies": {
-    "@comvar/core-readonly": "^0.3.1",
-    "@lutherts/error-handling": "^0.2.21",
+    "@comvar/core-readonly": "^0.3.2",
+    "@lutherts/error-handling": "^0.2.22",
     "comvar-readonly-typescript-server-plugin": "file:plugin/package/comvar-readonly-typescript-server-plugin-0.1.10.tgz"
   },
   "devDependencies": {
